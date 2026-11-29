@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "title": "200亿美元…史上最贵AI自媒体",
+    "summary": "一位个人博主以200亿美元估值出售其AI自媒体博客，创下史上最贵AI自媒体纪录。该博客被认为可能是有史以来投资回报率最高的个人博客。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/11/513577.html"
+  },
+  {
+    "id": 2,
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "summary": "谷歌Tibo亲授Gemini 4 Neon的内部打开方式，第一步就是删光旧规则。转投Gemini的用户可借此了解这一操作要点。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/11/513555.html"
+  },
+  {
+    "id": 3,
+    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "summary": "国产芯片训练千亿大模型取得突破，8192张昇腾芯片成功训练出285B大模型，并开源模型权重。同时，团队公开了32页训练手册，详细披露训练全过程。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/11/513535.html"
+  },
+  {
+    "id": 4,
+    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "summary": "xAI联合创始人张国栋与戴自航离职创业，仅用90天就开发出被称为“互联网时光机”的产品。目前该项目还只是热身阶段。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/11/513507.html"
+  },
+  {
+    "id": 5,
+    "title": "DeepSeek能帮知乎翻身吗？",
+    "summary": "知乎近期出资15亿元认购的投资基金已间接投资DeepSeek，随后双方官宣展开内容合作，未来DeepSeek引用知乎内容时将展示标题、摘要及创作者信息并支持跳转。此举被视为知乎在用户搜索习惯转向小红书、抖音、DeepSeek等平台后寻求翻身的重要布局。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/87264.html"
+  },
+  {
+    "id": 6,
+    "title": "国内Personal Agent战火，被突袭上线的小豆点燃",
+    "summary": "豆包上线AI个人助理“小豆APP”，与豆包共用账号、记忆和会员权益，具备主动帮助和长期跟进事务的能力。此次字节突袭上线小豆，点燃了国内Personal Agent市场，标志着该领域进入大厂时代。",
+    "image_url": "",
+    "date": "2026-11-27",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/87086.html"
+  },
+  {
+    "id": 7,
+    "title": "如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践",
+    "summary": "腾讯在构建开源多智能体框架Octop的实践中，核心挑战是让Agent能沉淀“工作直觉”——在恰当时刻想起、核对并更新过往经验，例如记住写作偏好或延续技术选型。难点在于记住讨论中形成的结论，如用户约束、助手建议、工具结果与最终拍板的完整链路。",
+    "image_url": "",
+    "date": "2026-11-27",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/87055.html"
+  },
+  {
+    "id": 8,
+    "title": "马云又孵化出一家1500亿估值的公司？",
+    "summary": "马云现身阿里旗下芯片公司平头哥办公区，与员工交流合影，引发关注。平头哥正冲刺港股IPO，有投资机构给出200亿至300亿美元（约1400亿至2100亿元人民币）的估值。平头哥由阿里2018年合并中天微与达摩院芯片业务成立，名称由马云亲自拍板。",
+    "image_url": "",
+    "date": "2026-11-27",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/86998.html"
+  },
+  {
+    "id": 9,
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "summary": "据Android Authority在One UI 9.5测试版中发现的代码，三星正在测试一项名为Recompose的功能，可能允许用户在拍照后更改照片角度。该代码属于三星照片编辑器应用，基于现有的Move工具开发，用户可在Move等模式间切换。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+  },
+  {
+    "id": 10,
+    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+    "summary": "安卓的DIY小部件带来了一种随性编程的乐趣。用户希望AI能提醒自己是否即将错过公交车，需要一个能实时显示家附近公交站到站信息的小部件，而不是在手机屏幕上点来点去找应用。",
+    "image_url": "",
+    "date": "2026-11-27",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+  },
+  {
+    "id": 11,
+    "title": "查看网站地图\n            >",
+    "summary": "抱歉，您提供的新闻内容为空（仅有标题“查看网站地图”和“内容：”字样，无实质正文），无法提炼摘要。请补充完整的新闻正文内容。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://www.10jqka.com.cn/sitemap_index.shtml"
+  },
+  {
+    "id": 12,
+    "title": "煤电EPC订单放量，设计院牵头模式重构火电建设格局",
+    "summary": "煤电EPC订单量显著增长，设计院牵头的新模式正在重构火电建设格局。这一变化推动行业分工调整，相关企业订单放量。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329209.shtml"
+  },
+  {
+    "id": 13,
+    "title": "十一月底的一则中标公告，把煤电EPC工程这个略显沉寂的行业重新拉回视野。中国能建2026年11月26日公告，其子公司中国电力工程顾问集团西北电力设计院中标晋能控股塔山三期2×100万千瓦煤电 ...",
+    "summary": "中国能建2026年11月26日公告，其子公司中国电力工程顾问集团西北电力设计院中标晋能控股塔山三期2×100万千瓦煤电EPC工程。该中标公告使略显沉寂的煤电EPC工程行业重新受到关注。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329209.shtml"
+  },
+  {
+    "id": 14,
+    "title": "量检测设备跨过临界点，国产化卡在重复采购而非首台验证",
+    "summary": "国产量检测设备已跨过首台验证的临界点，但国产化推进的主要障碍在于重复采购不足，而非首台验证环节。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329194.shtml"
+  },
+  {
+    "id": 15,
+    "title": "精测电子11月26日公告签订日常经营性重大合同，客户以《采购订单》形式采购半导体量检测设备，公告未披露具体金额。这笔订单的行业意义不在于金额大小，而在于订单形态——从单台验证机采购 ...",
+    "summary": "精测电子11月26日公告签订日常经营性重大合同，客户以《采购订单》形式采购半导体量检测设备，公告未披露具体金额。这笔订单的行业意义不在于金额大小，而在于订单形态——从单台验证机采购转向批量采购。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329194.shtml"
+  },
+  {
+    "id": 16,
+    "title": "景旺电子加码高阶mSAP线路板，26.8亿元扩产瞄准AI算力光模块市场",
+    "summary": "景旺电子宣布加码高阶mSAP线路板，投资26.8亿元扩产，瞄准AI算力光模块市场。此次扩产旨在满足AI算力需求增长带来的高阶线路板市场机遇。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329184.shtml"
+  },
+  {
+    "id": 17,
+    "title": "11月27日晚间，景旺电子（603228/03228）披露董事会决议，审议通过投资建设高阶mSAP精密线路板项目的议案，预计总投资26.8亿元。项目实施主体为珠海景泓电子技术有限公司，系景旺电子三级全 ...",
+    "summary": "景旺电子董事会审议通过投资建设高阶mSAP精密线路板项目的议案，预计总投资26.8亿元。项目实施主体为珠海景泓电子技术有限公司，系景旺电子三级全资子公司。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329184.shtml"
+  },
+  {
+    "id": 18,
+    "title": "广东算力规划落子：规模目标之外，调度与词元交易被推上前台",
+    "summary": "广东省发布算力规划，除设定规模目标外，将算力调度和词元交易列为重点推进方向。规划强调通过统一调度提升算力资源利用效率，并探索词元交易机制以推动算力市场化配置。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329163.shtml"
+  },
+  {
+    "id": 19,
+    "title": "11月17日与11月26日，广东省在两个相隔不到十天的时间窗口内，先后印发《数字广东建设“十五五”规划》与《广东省算力发展“十五五”规划》。前者由广东省人民政府印发，后者由省政务服务和 ...",
+    "summary": "广东省在不到十天内先后印发两份“十五五”专项规划：11月17日由省政府印发《数字广东建设“十五五”规划》，11月26日由省政务服务和数据管理局印发《广东省算力发展“十五五”规划》。两份规划分别聚焦数字广东建设与算力发展，形成短周期内的配套政策布局。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329163.shtml"
+  },
+  {
+    "id": 20,
+    "title": "广东算力规划落地：规模目标之外，能耗门槛与词元交易改写产业逻辑",
+    "summary": "广东省发布算力规划，在设定规模目标的同时引入能耗门槛和词元交易机制，重塑产业发展逻辑。新规通过能效约束与交易模式创新，推动算力产业从单纯追求规模转向高质量发展。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329143.shtml"
+  },
+  {
+    "id": 21,
+    "title": "11月17日与11月26日，广东省在不到半个月内接连印发《数字广东建设“十五五”规划》与《广东省算力发展“十五五”规划》。两份文件分工明确：前者定调全省数字化建设框架，后者专项部署算力 ...",
+    "summary": "广东省在不到半个月内接连印发《数字广东建设“十五五”规划》与《广东省算力发展“十五五”规划》，前者定调全省数字化建设框架，后者专项部署算力发展。两份文件分工明确，共同构成广东“十五五”时期数字化与算力基础设施建设的顶层设计。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329143.shtml"
+  },
+  {
+    "id": 22,
+    "title": "广东算力规划的两条暗线：能耗门槛卡住建设节奏，词元交易改写运营逻辑",
+    "summary": "广东省算力规划面临能耗门槛制约建设节奏，同时词元交易模式正在改写算力运营逻辑。这两条暗线共同影响广东算力产业的布局与发展路径。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329134.shtml"
+  },
+  {
+    "id": 23,
+    "title": "11月26日，广东省政务服务和数据管理局、省发展改革委联合印发《广东省算力发展“十五五”规划》。此前半个月，11月17日，广东省人民政府已印发《数字广东建设“十五五”规划》。两份文件一 ...",
+    "summary": "广东省政务服务和数据管理局、省发展改革委于11月26日联合印发《广东省算力发展“十五五”规划》，此前11月17日省政府已印发《数字广东建设“十五五”规划》。两份规划相继出台，共同构成广东“十五五”时期算力发展与数字广东建设的顶层设计。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329134.shtml"
+  },
+  {
+    "id": 24,
+    "title": "英伟达GTC大会黄仁勋拟缺席，AI硬科技股暗盘全线上涨",
+    "summary": "英伟达GTC大会即将召开，黄仁勋拟缺席。AI硬科技股暗盘全线上涨。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329133.shtml"
+  },
+  {
+    "id": 25,
+    "title": "据证券时报，11月29日，AI硬科技股暗盘全线上涨，截至发稿，英伟达暗盘涨超1.5%，SK海力士、闪迪涨超2%，美光科技、AMD、迈威尔科技、英特尔等均涨超1%。据悉，英伟达将于当地时间11月30日 ...",
+    "summary": "11月29日，AI硬科技股暗盘全线上涨，英伟达涨超1.5%，SK海力士、闪迪涨超2%，美光科技、AMD、迈威尔科技、英特尔等均涨超1%。据悉，英伟达将于当地时间11月30日发布重要消息。",
+    "image_url": "",
+    "date": "2026-11-28",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261129/c682329133.shtml"
+  }
+]
