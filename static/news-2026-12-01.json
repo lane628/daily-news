@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+    "summary": "九识智能发布世界模型与VLA技术并上车，万台无人车集体升级为“老司机”，专治马路“鬼探头”。公司方面表示，造车已不是主要瓶颈。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/514312.html"
+  },
+  {
+    "id": 2,
+    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+    "summary": "技术红利正从建模环节向游戏制作的其他链条扩散。文章以让怪兽在游戏中跳“闪身步”为例，探讨了实现这一效果所需的具体步骤。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/514272.html"
+  },
+  {
+    "id": 3,
+    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+    "summary": "小米自驾团队发布最新技术报告DriveFoundry，围绕自动驾驶大模型的六个关键问题展开深入解读。报告提出“车上做决定和车下改模型可以沿着同一条记录往回查”的核心理念，展示了小米在自动驾驶大模型领域的技术思考与解决方案。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/514239.html"
+  },
+  {
+    "id": 4,
+    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+    "summary": "阶跃发布全新旗舰模型Step 5，宣称在1T参数以下为全球第一，主打用更少Token实现更强智能。该模型能以5块钱成本直出《饥饿游戏》宣传片。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/514193.html"
+  },
+  {
+    "id": 5,
+    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+    "summary": "百度开源了一款0.5B参数的小模型，将GPT-6.2级视觉能力压缩其中，可重绘梗图、论文和CAD工程图，并支持拆解修改。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/514133.html"
+  },
+  {
+    "id": 6,
+    "title": "Google will allow you to opt out of AI training without losing your search history",
+    "summary": "谷歌推出新设置，允许用户在不关闭搜索历史记录的情况下阻止其AI模型利用个人活动数据进行训练。此举逆转了今年早些时候的政策变化，此前用户必须关闭“搜索服务历史”选项才能阻止AI训练。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+  },
+  {
+    "id": 7,
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "summary": "近日AI界盛传Anthropic内部AI模型已破解2048位RSA加密标准，该标准对互联网平台、金融基础设施和加密货币至关重要，引发知名评论人士对互联网加密终结的担忧。Anthropic随后发布的研究成果使这一传言不攻自破。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+    "id": 8,
+    "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "summary": "据Business Insider报道，谷歌计划将搜索转变为能了解用户兴趣并代为行动的“个人知识代理”。谷歌搜索负责人莉兹·里德在内部路线图中表示，希望在2027年及以后“从根本上改变人们对谷歌搜索的认知”。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+  },
+  {
+    "id": 9,
+    "title": "Muse Charm launches this week, and it’s going on sale today",
+    "summary": "Meta宣布其Muse Charm AI设备售价299美元，用户可通过Muse AI代理立即下单。据彭博社报道，该产品将于周四在Meta门店上市。这款小型设备配有屏幕，外形类似主打AI功能的电子宠物Tamagotchi。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+  },
+  {
+    "id": 10,
+    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+    "summary": "英伟达CEO黄仁勋在国会作证时表示，在与Alice Huang的接触中，他“不相信”她是间谍或中国特工。黄仁勋还发表了开场白，称自己“犯了严重错误”。立法者将就他与前Megaspeed相关人员的关系所引发的国家安全担忧对他进行质询。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+  },
+  {
+    "id": 11,
+    "title": "查看网站地图\n            >",
+    "summary": "抱歉，您提供的新闻内容为空（仅有标题“查看网站地图”），没有正文可供概括。请补充完整的新闻内容，我将为您提炼2-3句中文摘要。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://www.10jqka.com.cn/sitemap_index.shtml"
+  },
+  {
+    "id": 12,
+    "title": "全球资金与散户入场助推IPO回暖，Evercore看好2027年工业、医疗保健企业上市",
+    "summary": "Evercore投行CEO约翰·温伯格表示，在全球资金充裕和散户投资者积极参与的推动下，IPO市场正在回暖，预计2027年工业与医疗保健领域的企业上市将表现活跃。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477734.shtml"
+  },
+  {
+    "id": 13,
+    "title": "投资银行Evercore(EVR.US)股权资本市场业务主管Kristen Grippi表示，国际投资者及散户投资者是推动今年首次公开募股(IPO)市场蓬勃发展的重要力量，预计未来仍将为股权资本市场提供有力支撑 ...",
+    "summary": "Evercore股权资本市场业务主管Kristen Grippi表示，国际投资者及散户投资者是推动今年IPO市场蓬勃发展的重要力量。她预计这两类投资者未来仍将为股权资本市场提供有力支撑。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477734.shtml"
+  },
+  {
+    "id": 14,
+    "title": "券商已推荐240只“收官月”金股",
+    "summary": "截至11月28日，已有20家券商推荐了240只12月金股，其中美的集团和立讯精密均获5家券商推荐，成为最受青睐的个股。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477701.shtml"
+  },
+  {
+    "id": 15,
+    "title": "近期，券商密集发布12月份金股名单与市场研判观点。截至记者发稿，已有30家券商合计推荐240只“收官月”金股，药明康德、贵州茅台、美的集团位居推荐热度前列。从推荐次数看，药明康德获8家 ...",
+    "summary": "近期已有30家券商合计推荐240只12月金股，药明康德、贵州茅台、美的集团位居推荐热度前列，其中药明康德获8家券商推荐。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477701.shtml"
+  },
+  {
+    "id": 16,
+    "title": "中央企业创新联合体增至32个 涉机器人等领域",
+    "summary": "中央企业创新联合体已增至32个，涉及机器人等多个领域。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477329.shtml"
+  },
+  {
+    "id": 17,
+    "title": "12月2日，国务院国资委启动“十五五”中央企业创新联合体升级行动，锚定2030年中央企业创新联合体总体建设目标，从三个方面推动各中央企业创新联合体全面升级：升级功能作用，更好服务国家 ...",
+    "summary": "国务院国资委12月2日启动“十五五”中央企业创新联合体升级行动，锚定2030年中央企业创新联合体总体建设目标。行动从升级功能作用等三个方面推动各中央企业创新联合体全面升级，以更好服务国家战略需求。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477329.shtml"
+  },
+  {
+    "id": 18,
+    "title": "李强同主要国际经济组织负责人举行“1+10”对话会时表示 加强国际金融风险防控与监管合作",
+    "summary": "国务院总理李强12月9日在北京同主要国际经济组织负责人举行“1+10”对话会。李强表示，中方愿同各方加强国际金融风险防控与监管合作，共同维护全球金融稳定。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477308.shtml"
+  },
+  {
+    "id": 19,
+    "title": "● 新华社厦门12月2日电(记者邹伟伍岳)12月2日，国务院总理李强在厦门同主要国际经济组织负责人举行“1+10”对话会。新开行行长罗塞芙、世行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃 ...",
+    "summary": "国务院总理李强12月2日在厦门同主要国际经济组织负责人举行“1+10”对话会，新开行行长罗塞芙、世行行长彭安杰、国际货币基金组织总裁格奥尔基耶娃等出席。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477308.shtml"
+  },
+  {
+    "id": 20,
+    "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+    "summary": "习近平和彭丽媛同金正恩夫妇举行茶叙，就共同关心的话题亲切交流。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477303.shtml"
+  },
+  {
+    "id": 21,
+    "title": "● 新华社北京12月2日电12月2日，中共中央总书记、国家主席习近平和夫人彭丽媛同朝鲜劳动党总书记、国务委员长金正恩和夫人李雪主在中南海举行茶叙。习近平指出，今年是中朝交往史上具有特 ...",
+    "summary": "12月2日，中共中央总书记、国家主席习近平和夫人彭丽媛同朝鲜劳动党总书记、国务委员长金正恩和夫人李雪主在中南海举行茶叙。习近平指出，今年是中朝交往史上具有特殊意义的一年。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477303.shtml"
+  },
+  {
+    "id": 22,
+    "title": "当“稳健”理财露出波动的一面",
+    "summary": "近期多只以“稳健”为卖点的银行理财产品出现净值波动甚至跌破初始净值，引发投资者关注。业内人士指出，资管新规后理财产品全面净值化，底层资产价格波动会直接反映在净值上，投资者需重新审视“稳健”的含义。专家建议投资者关注产品投向和风险等级，避免盲目追求预期收益率。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477292.shtml"
+  },
+  {
+    "id": 23,
+    "title": "编者按11月以来，部分中低风险理财产品净值出现回撤，引发市场关注。本报今起推出“理财深观察”系列报道，将从多个维度展开调研，倾听一线声音、拆解实操路径、梳理行业反思，传递风险适配 ...",
+    "summary": "11月以来部分中低风险理财产品净值出现回撤，引发市场关注。本报今起推出“理财深观察”系列报道，将从多个维度展开调研，倾听一线声音、拆解实操路径、梳理行业反思，传递风险适配理念。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477292.shtml"
+  },
+  {
+    "id": 24,
+    "title": "习近平复信“读懂中国之友”",
+    "summary": "习近平复信“读懂中国之友”，鼓励他们继续深入了解中国、讲好中国故事。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477291.shtml"
+  },
+  {
+    "id": 25,
+    "title": "● 新华社北京12月2日电近日，国家主席习近平复信“读懂中国之友”，鼓励他们继续积极参与和支持“读懂中国”事业，为推动构建人类命运共同体多作贡献。习近平指出，当前，世界之变、时代之 ...",
+    "summary": "国家主席习近平近日复信“读懂中国之友”，鼓励他们继续积极参与和支持“读懂中国”事业，为推动构建人类命运共同体多作贡献。习近平指出，当前世界之变、时代之变正以前所未有的方式展开，希望国际友人继续关注中国、读懂中国。",
+    "image_url": "",
+    "date": "2026-12-01",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261203/c682477291.shtml"
+  }
+]
