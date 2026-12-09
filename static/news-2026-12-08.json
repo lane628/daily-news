@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+    "summary": "杭州95后团队凭借超20万卡智算实战经验，在迪拜全球亮相智算网络全链路技术，将中国智算实战经验带向全球。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516051.html"
+  },
+  {
+    "id": 2,
+    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+    "summary": "网易推出AI输入神器，号称“打工人免费嘴替”，用户可将打字任务外包给AI，15秒直出排版内容。该产品定位为“人与AI第一次交换意图的入口”，旨在提升文字输入与排版效率。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516032.html"
+  },
+  {
+    "id": 3,
+    "title": "字节回归创始人模式，梁汝波亲自挂帅 Seed Model，核心业务收归职能化统筹",
+    "summary": "字节跳动启动新一轮组织架构调整，强化产品与技术驱动，推行职能化整合。信息平台方面，抖音、TikTok、今日头条、番茄小说及红果短剧的产品战略、工程研发与算法团队分别由支颖、梁宇明、刘作涛统筹负责。AI业务方面，CEO梁汝波亲自兼任大模型部门Seed Model负责人，谭待转为直接向梁汝波汇报。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/90315.html"
+  },
+  {
+    "id": 4,
+    "title": "WorkBuddy宣布接入苹果 Keynote、Pages、Numbers",
+    "summary": "腾讯WorkBuddy宣布接入苹果Keynote、Pages、Numbers三款办公软件，成为国内首个接入这三款苹果办公软件的办公智能体。接入后，AI不仅能生成内容，还能直接读取已打开的文件，检查问题、修改页面、处理数据，例如通过Keynote逐页提炼和检查PPT。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/90342.html"
+  },
+  {
+    "id": 5,
+    "title": "从数据底座到驱动增长：小红书创新业务数仓的 AI 实践",
+    "summary": "小红书数仓团队借助AI独立打造了一站式数据服务平台One App，面向创新业务提供开箱即用的数据工具。该平台旨在解决AI加速App开发后产品验证滞后的问题，让Builder在App上线后即可看清用户使用情况，从而决定产品下一步走向。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/90302.html"
+  },
+  {
+    "id": 6,
+    "title": "AI时代的《人月神话》",
+    "summary": "《人月神话》源于布鲁克斯1964年接手大型操作系统开发项目的失败复盘，上千人参与却导致项目严重延期。书中提出著名的人月定律：面对紧急项目，加人往往适得其反，用“人”交换“时间”只是一个神话。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/90277.html"
+  },
+  {
+    "id": 7,
+    "title": "微信推出“好内容”标准，达标可获流量扶持",
+    "summary": "微信小店《带货者内容等级》管理规则于12月8日正式生效，带货直播内容将按“达标”和“暂未达标”两档评估并纳入带货星级体系。平台明确“看得舒服、讲得清楚、讲出门道、有交流感”四项“好内容”标准，达标者可获流量扶持。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/90349.html"
+  },
+  {
+    "id": 8,
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "summary": "Anthropic宣布更新使用政策，禁止用户利用Claude开发或改进破解密码学的方法。此举是因应近期AI模型在密码学中发现漏洞的进展而采取的保障措施。密码学是互联网安全的核心基础。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  {
+    "id": 9,
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "summary": "美国司法部指控一名中国科技高管代表Megaspeed公司将英伟达高性能AI芯片转运至中国。最新公布的起诉书扩展了针对Super Micro联合创始人Yih-Shyan “Wally” Liaw等人的联邦案件。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+  },
+  {
+    "id": 10,
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "summary": "微软总裁布拉德·史密斯周二在华盛顿特区警告称，人类已集体失去对创造的人工智能的控制。他呼吁在国会权力格局变化之际迅速采取立法行动，并提到高校、公用事业等各行业的IT团队也需参与应对。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+  },
+  {
+    "id": 11,
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "summary": "Canva推出名为Cora的新AI智能体，能深入理解平台格式与工具，从而更高效地生成更优质的设计。Cora利用Canva创意套件制作演示文稿、文档、表格、网站、社交媒体帖子、视频等内容。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+  },
+  {
+    "id": 12,
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "summary": "谷歌今日发布全新图像模型Nano Banana 3，并同步更新Gemini应用的图像生成功能。用户现可创建“自定义风格”应用于图像，还能进行一些通常需在Photoshop或Canva等专业编辑器中完成的简单调整。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+  },
+  {
+    "id": 13,
+    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+    "summary": "AI硬件时代或许尚未到来，但有一类产品已经大获成功，市面上有Plaud、Pocket、Notta、HiDock等多种名称，其功能是记录生活或会议内容并帮助记住重要信息。Nothing推出的Ear Note是一款兼具耳机功能的会议记录设备。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+  },
+  {
+    "id": 14,
+    "title": "The Verge’s 2026 in review",
+    "summary": "The Verge将在未来一个月内发布记者对2026年科技、政治和文化趋势的回顾与反思。2026年是值得铭记的一年，AI突破与AI安全灾难、CEO丑闻与内存（RAM）问题交织，令人难以分辨。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
+  },
+  {
+    "id": 15,
+    "title": "New York Times sues SpaceX over Grok copyright infringement",
+    "summary": "《纽约时报》起诉埃隆·马斯克的SpaceX公司侵犯版权，指控其非法使用该报新闻文章来训练和运行AI聊天机器人Grok。该诉讼于周一在旧金山联邦法院提起，称SpaceX将Grok宣传为新闻来源，并声称该聊天机器人会复述或“密切”重现其报道内容。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+  },
+  {
+    "id": 16,
+    "title": "查看网站地图\n            >",
+    "summary": "抱歉，您提供的新闻内容仅为“查看网站地图 >”，没有包含任何实质性的新闻正文、数据或人名，无法进行概括。请补充完整的新闻内容。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://www.10jqka.com.cn/sitemap_index.shtml"
+  },
+  {
+    "id": 17,
+    "title": "【学习贯彻党的二十届五中全会精神】如何更好发挥民主集中制的政治优势、组织优势、制度优势、工作优势?",
+    "summary": "该新闻围绕学习贯彻党的二十届五中全会精神，探讨如何更好发挥民主集中制的政治优势、组织优势、制度优势和工作优势。内容未提供具体数据或人名。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682715019.shtml"
+  },
+  {
+    "id": 18,
+    "title": "《决定》提出，“更好发挥民主集中制的政治优势、组织优势、制度优势、工作优势”。民主集中制是党的根本组织原则和领导制度。更好发挥民主集中制优势，要完善和落实民主集中制各项制度，充 ...",
+    "summary": "《决定》提出更好发挥民主集中制的政治优势、组织优势、制度优势、工作优势。民主集中制是党的根本组织原则和领导制度，更好发挥其优势需完善和落实民主集中制各项制度。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682715019.shtml"
+  },
+  {
+    "id": 19,
+    "title": "税务部门：个人折价出售闲置物品无需缴纳个税",
+    "summary": "税务部门明确，个人折价出售闲置物品无需缴纳个税。这一政策适用于个人处理自用闲置物品的情形，不涉及经营行为。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682714843.shtml"
+  },
+  {
+    "id": 20,
+    "title": "12月4日，税务部门发布12366热点问答，对通过“闲鱼”“转转”等二手物品销售平台折价出售个人闲置物品是否需要缴纳个税问题进行解答。虽然按照个人所得税法规定，纳税人通过二手交易平台转 ...",
+    "summary": "税务部门12月4日通过12366热点问答回应，个人在“闲鱼”“转转”等二手平台折价出售闲置物品，按现行个人所得税法规定原则上无需缴纳个税。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682714843.shtml"
+  },
+  {
+    "id": 21,
+    "title": "政治局会议定调2027年经济工作，多家券商最新解读",
+    "summary": "政治局会议定调2027年经济工作，多家券商发布最新解读。券商普遍认为会议释放了稳增长信号，重点关注财政货币政策协同发力及扩大内需方向。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682714442.shtml"
+  },
+  {
+    "id": 22,
+    "title": "12月7日，中共中央政治局召开会议，分析研究当前经济形势和经济工作，为明年即2027年的经济工作定下基调。会议中，“保持宏观政策基本稳定”“以进促稳”“就业优先”等表述迅速成为市场关 ...",
+    "summary": "中共中央政治局12月7日召开会议，分析研究当前经济形势并为2027年经济工作定下基调，会议提出“保持宏观政策基本稳定”“以进促稳”“就业优先”等表述，迅速成为市场关注焦点。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682714442.shtml"
+  },
+  {
+    "id": 23,
+    "title": "特朗普喊话降息 美联储12月仍拟加息25个基点",
+    "summary": "美联储计划在12月加息25个基点，尽管特朗普喊话要求降息。特朗普的施压与美联储的加息决定形成对立。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713348.shtml"
+  },
+  {
+    "id": 24,
+    "title": "特朗普在议息会议前喊话降息，市场却在同一天为加息25个基点定价。喊话与决议方向相反，这中间的落差，才是理解2027年利率路径的入口。先说结论：对12月这次决议，降息呼吁的边际影响接近于 ...",
+    "summary": "特朗普在议息会议前呼吁降息，但市场同日却为加息25个基点定价，喊话与决议方向相反。这一落差是理解2027年利率路径的关键，而对12月决议而言，降息呼吁的边际影响接近于零。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713348.shtml"
+  },
+  {
+    "id": 25,
+    "title": "政治局会议定调扩内需 社零0.4%与投资降8.1%待解",
+    "summary": "中共中央政治局会议定调扩大内需，着力解决社会消费品零售总额仅增长0.4%、投资下降8.1%的突出问题。会议针对当前消费与投资需求疲弱的态势作出部署，要求采取有效措施提振内需。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713347.shtml"
+  },
+  {
+    "id": 26,
+    "title": "12月7日的政治局会议把扩内需和就业优先摆到突出位置，但摆在桌面上的另一组数字是：10月社会消费品零售总额同比只增长0.4%，1至10月固定资产投资同比下降8.1%。政策定调与需求现实之间的这 ...",
+    "summary": "12月7日政治局会议将扩内需和就业优先摆在突出位置，但10月社会消费品零售总额同比仅增长0.4%，1至10月固定资产投资同比下降8.1%，政策定调与需求现实之间存在明显落差。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713347.shtml"
+  },
+  {
+    "id": 27,
+    "title": "特朗普喊话降息 美联储12月加息几无悬念",
+    "summary": "美联储将于12月宣布加息，这将是美联储今年第四次加息，几乎毫无悬念。美国总统特朗普再次喊话美联储，称“希望美联储降低利率”，但市场普遍预期美联储将加息25个基点。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713297.shtml"
+  },
+  {
+    "id": 28,
+    "title": "特朗普在社交平台喊话，美国应当拥有全球最低利率。几乎同一时间，市场对12月9日议息会议的定价是：加息25个基点，概率高达95%。一个要降，一个要加。这不是简单的口水仗，而是一场关于“谁 ...",
+    "summary": "特朗普在社交平台喊话称美国应当拥有全球最低利率，而几乎同一时间市场对12月9日议息会议的定价是加息25个基点、概率高达95%。一个要降、一个要加，这并非简单的口水仗，而是一场关于“谁”的博弈。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713297.shtml"
+  },
+  {
+    "id": 29,
+    "title": "美联储12月加息几成定局 市场却押注2027年转向",
+    "summary": "美联储12月加息几乎已成定局，但市场却押注2027年政策将转向。这一预期分歧反映出投资者对短期紧缩与长期经济前景的不同判断。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713296.shtml"
+  },
+  {
+    "id": 30,
+    "title": "12月9日议息会议前，特朗普的助手向美联储理事会成员群发邮件，转达总统的降息诉求。总统本人在社交平台喊话，美国应当拥有全球最低利率。同一天，市场对12月加息25个基点的定价是压倒性的 ...",
+    "summary": "12月9日议息会议前，特朗普助手向美联储理事会成员群发邮件转达总统降息诉求，特朗普本人也在社交平台喊话称美国应拥有全球最低利率。同日市场对12月加息25个基点的定价呈压倒性态势。",
+    "image_url": "",
+    "date": "2026-12-08",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261209/c682713296.shtml"
+  }
+]
