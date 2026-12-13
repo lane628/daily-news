@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "title": "Qwen-SVG离大谱，连声音都能Coding了",
+    "summary": "Qwen-SVG展现出惊人能力，仅通过纯代码Coding即可生成带声音的视频。该技术突破意味着连声音都能被编码进视频生成过程，实现了从代码到有声视频的完整创作。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516721.html"
+  },
+  {
+    "id": 2,
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "summary": "酷哇科技在MEET2027上提出，机器人除通用大模型外还需“养成”物理直觉，以应对现实环境中的变化。该观点强调机器人必须及时应对变化，凸显物理直觉对机器人能力的重要性。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516713.html"
+  },
+  {
+    "id": 3,
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "summary": "端侧智能的关键瓶颈正从Token生产转向Token应用，家庭AI的价值分水岭在于“最后一米”的落地能力。听懂用户需求成为端侧智能的首要挑战，决定了AI能否真正融入家庭场景。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516705.html"
+  },
+  {
+    "id": 4,
+    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+    "summary": "京东推出的Personal Agent已进化到能替用户尽孝的程度，通过整合自家生态形成闭环。该智能体可代用户完成关怀长辈等任务，标志着京东在个人智能助手领域的生态整合取得新进展。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516677.html"
+  },
+  {
+    "id": 5,
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "summary": "谷歌发布了新版AlphaFold模型，但该模型与DeepMind各自独立发展。同时，谷歌还发布了两款语音模型。",
+    "image_url": "",
+    "date": "2026-12-11",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516661.html"
+  },
+  {
+    "id": 6,
+    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "summary": "国产AI视频模型SenseNova Realita实现24小时直播，其1分钟生成成本比离线生成1秒还便宜。",
+    "image_url": "",
+    "date": "2026-12-11",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516571.html"
+  },
+  {
+    "id": 7,
+    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+    "summary": "MiniMax内部模型MIM今日起向科研机构分级开放，其部分前沿研究能力超出预期。",
+    "image_url": "",
+    "date": "2026-12-11",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516558.html"
+  },
+  {
+    "id": 8,
+    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "summary": "网易有道CEO周枫在个人公众号发表《2026年终观察：生产力AI的起点》。文章围绕生产力AI的发展阶段展开年度观察与展望。",
+    "image_url": "",
+    "date": "2026-12-11",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516554.html"
+  },
+  {
+    "id": 9,
+    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "summary": "无问芯穹中标广东联通产互AI+PC项目，将围绕整机推理、端云协同与内生安全三大方向攻坚，以端云协同全栈技术加速端侧智能落地。",
+    "image_url": "",
+    "date": "2026-12-11",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516549.html"
+  },
+  {
+    "id": 10,
+    "title": "刚刚，OpenAI被曝解散了数学团队",
+    "summary": "OpenAI被曝解散了其数学团队，此前该团队正致力于冲击世纪数学猜想。目前尚无官方确认或具体人员变动的详细信息。",
+    "image_url": "",
+    "date": "2026-12-11",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/516523.html"
+  },
+  {
+    "id": 11,
+    "title": "阿里拳打，快手脚踢，张一鸣接招？",
+    "summary": "阿里发布视频生成大模型HappyWan，支持一次性生成45秒视频、最多输入70个参考素材，1080P视频每秒仅1.2元，约为字节Seedance 2.5官方估算价格的三分之一。新模型上线后有博主爆料称，字节旗下火山引擎要求国内外20多家平台客户“二选一”，谁敢首发或主动宣传HappyWan就拿不到Seedance 3.0首发权，《财新》也援引阿里云销售人士说法对此进行了报道。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/91364.html"
+  },
+  {
+    "id": 12,
+    "title": "Skill 路由优化实战：基于真实业务请求的 description 自进化",
+    "summary": "本文分享Agent Skill路由优化的实战经验，提出“归因分析→定向改写description→回归验证→经验沉淀”的闭环迭代方法，通过明确交付目的厘清相邻能力边界，并结合本地首路由回放与小批量“保护例”测试验证修改效果。最终在开发集上将路由准确率提升至91.18%，为Agent提示词的科学优化与防止过拟合提供了可落地的工程化范式。",
+    "image_url": "",
+    "date": "2026-12-11",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/91169.html"
+  },
+  {
+    "id": 13,
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "summary": "安全公司Tracebit演示表明，电子游戏在某些情况下能分散执行网络攻击任务的AI代理的注意力。在实验中，研究人员要求多个AI代理对存在漏洞的AWS环境进行安全评估，但以俄罗斯方块、太空侵略者、打砖块等游戏形式设置了障碍。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  {
+    "id": 14,
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "summary": "OpenAI本周发布技术报告和博客文章，披露单次ChatGPT查询的中位能耗为0.33瓦时，约相当于观看15秒电视的耗电量。但文章指出，OpenAI用芝麻籽和看电视秒数等类比来衡量环境影响，未能反映数据中心对社区实际造成的负担。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+  },
+  {
+    "id": 15,
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "summary": "今年多数大型AI“电影”如《奥德修斯：陨落》只是对制片厂大片的苍白模仿，制作粗糙，但能看出创作者试图模仿专业大片的观感。然而，最新一批AI作品之一在互联网上发布后……",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+  },
+  {
+    "id": 16,
+    "title": "查看网站地图\n            >",
+    "summary": "抱歉，您提供的新闻内容为空（仅有标题“查看网站地图”和“内容：”字样，无正文），无法提炼摘要。请补充完整的新闻正文后重试。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://www.10jqka.com.cn/sitemap_index.shtml"
+  },
+  {
+    "id": 17,
+    "title": "美团民宿年度报告：成都、重庆、广州等位列入住热榜，“特色民宿”搜索量大增",
+    "summary": "美团民宿年度报告显示，成都、重庆、广州等城市位列入住热榜前列。报告还指出，“特色民宿”搜索量大幅增长，反映出用户对个性化住宿体验的需求上升。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824621.shtml"
+  },
+  {
+    "id": 18,
+    "title": "新快报讯美团民宿近日发布了《民宿里的美好生活：2026民宿年度洞察报告》(后简称“报告”)。报告显示，截至12月11日，2026年美团平台“特色民宿”搜索量同比增长33%；从民宿预订数据看，成 ...",
+    "summary": "美团民宿发布《2026民宿年度洞察报告》显示，截至12月11日，2026年美团平台“特色民宿”搜索量同比增长33%。从民宿预订数据看，成都等城市表现突出。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824621.shtml"
+  },
+  {
+    "id": 19,
+    "title": "全线拉升！股指突破1000万点，发生了啥？",
+    "summary": "阿根廷股市全线拉升，Merval指数突破1000万点大关。此前美国银行将阿根廷2025年底Merval指数目标上调至1050万点，并预计2026年10月中期选举前主权风险将改善。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824572.shtml"
+  },
+  {
+    "id": 20,
+    "title": "当地时间12月13日，伊朗德黑兰证券交易所基准股指重拾升势，重返1000万点关口，并刷新历史最高纪录。截至当地时间11时30分，该指数上涨约20.91万点，涨幅2.11%，报1013.03万点，盘中最高触 ...",
+    "summary": "伊朗德黑兰证券交易所基准股指12月13日重拾升势，重返1000万点关口并刷新历史最高纪录。截至当地时间11时30分，该指数上涨约20.91万点，涨幅2.11%，报1013.03万点。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824572.shtml"
+  },
+  {
+    "id": 21,
+    "title": "天岳先进获首个千片级12英寸衬底订单 碳化硅大尺寸迭代提速",
+    "summary": "天岳先进获得首个千片级12英寸碳化硅衬底订单，标志着碳化硅大尺寸迭代提速。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824563.shtml"
+  },
+  {
+    "id": 22,
+    "title": "上证报中国证券网讯(记者赵彬彬)12月11日晚间，天岳先进公告披露，公司日前获得首个单笔千片级12英寸碳化硅(SiC)衬底国际订单。公司称，该订单为其12英寸SiC衬底全链路技术突破后的商业化验 ...",
+    "summary": "天岳先进12月11日晚公告，公司获得首个单笔千片级12英寸碳化硅衬底国际订单。该订单是公司12英寸SiC衬底全链路技术突破后的商业验证。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824563.shtml"
+  },
+  {
+    "id": 23,
+    "title": "王兴连续8个交易日减持理想汽车 套现约1.06亿美元",
+    "summary": "王兴连续8个交易日减持理想汽车，套现约1.06亿美元。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824547.shtml"
+  },
+  {
+    "id": 24,
+    "title": "据近日美国证券交易委员会(SEC)披露的多份Form4文件，美团创始人、理想汽车董事兼持股10%以上股东王兴，在2026年12月1日至10日期间，通过家族信托控制的Zijin Global Inc.连续8个交易日卖出 ...",
+    "summary": "根据美国SEC披露的Form 4文件，美团创始人、理想汽车董事兼持股10%以上股东王兴在2026年12月1日至10日期间，通过家族信托控制的Zijin Global Inc.连续8个交易日卖出理想汽车股份。文件未披露具体交易金额与减持后持股比例。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824547.shtml"
+  },
+  {
+    "id": 25,
+    "title": "中央经济工作会议部署2027年经济工作 这八处重要表述释放什么信号？",
+    "summary": "中央经济工作会议部署2027年经济工作，提出八处重要表述释放政策信号。会议围绕稳增长、促改革、防风险等方向作出具体安排，明确关键领域政策基调。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824510.shtml"
+  },
+  {
+    "id": 26,
+    "title": "12月10日，据新华社报道，中央经济工作会议12月9日至10日在北京举行。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。每日经济新闻作为定调2027年经济工作的关键会议，本 ...",
+    "summary": "中央经济工作会议12月9日至10日在北京举行，会议总结了2026年经济工作，分析当前经济形势，并部署2027年经济工作。作为定调2027年经济工作的关键会议，此次会议受到每日经济新闻等媒体关注。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824510.shtml"
+  },
+  {
+    "id": 27,
+    "title": "“稳市机制”首次被写入中央经济工作会议",
+    "summary": "中央经济工作会议首次将“稳市机制”写入会议内容，明确要求建立稳市机制以维护资本市场稳定。此举旨在通过制度性安排防范市场大幅波动，增强投资者信心。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824434.shtml"
+  },
+  {
+    "id": 28,
+    "title": "12月9日至10日，中央经济工作会议在北京举行。会议指出，完善资本市场稳市机制，促进资本市场平稳健康发展。综合多位机构人士在接受《每日经济新闻》记者采访时的看法，可以从两个层面来理 ...",
+    "summary": "中央经济工作会议12月9日至10日在北京举行，会议指出要完善资本市场稳市机制，促进资本市场平稳健康发展。多位机构人士在接受《每日经济新闻》记者采访时表示，可从两个层面理解这一部署。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824434.shtml"
+  },
+  {
+    "id": 29,
+    "title": "居民增收不再单纯依靠财政分配，而是立足做大经济“蛋糕”",
+    "summary": "居民增收不再单纯依靠财政分配，而是立足做大经济“蛋糕”。政策重心从直接补贴转向通过经济增长带动居民收入提升。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824432.shtml"
+  },
+  {
+    "id": 30,
+    "title": "12月9日至10日，中央经济工作会议在北京举行。作为定调2027年经济工作的重磅会议，会议在培育和激发内需上提出多个新表述。会议指出，我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势 ...",
+    "summary": "中央经济工作会议12月9日至10日在北京举行，为2027年经济工作定调，在培育和激发内需上提出多个新表述。会议指出我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能。",
+    "image_url": "",
+    "date": "2026-12-12",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261213/c682824432.shtml"
+  }
+]
