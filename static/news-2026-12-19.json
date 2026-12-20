@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+    "summary": "清华数学系学生退学转码，投身3A游戏开发，立志成为“死前发财的游戏界梵高”。他带着1亿元资金逐梦游戏圈。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/518011.html"
+  },
+  {
+    "id": 2,
+    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "summary": "GPT-6.3 Astra 学会了汽修技能，能够通过听声音诊断车辆故障。该模型还展现出对未拍摄内容的推断能力，可以“猜出”画面之外的信息。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/518009.html"
+  },
+  {
+    "id": 3,
+    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "summary": "A社CEO也嘉豪表示，公司本有能力在AI领域采取更具侵略性的策略“血洗AI圈”，但最终选择克制，因此少赚了数十亿美元。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517999.html"
+  },
+  {
+    "id": 4,
+    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+    "summary": "分子之心张德强在MEET2027大会上指出，AI正推动生物工程从预测结构迈向设计功能，进入可编程时代。生命科学由此迎来从结构预测到功能设计的关键跃迁。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517993.html"
+  },
+  {
+    "id": 5,
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "summary": "菲尔兹奖得主陶哲轩近日在AI辅助下一天内连发3篇论文，并用35页篇幅解释AI仅用5页完成的证明。他认为未来数学论文的价值将更多体现在叙事上。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517995.html"
+  },
+  {
+    "id": 6,
+    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+    "summary": "谷歌发布新一代Gemini，主打并行开发能力，编程成本降低30%。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517989.html"
+  },
+  {
+    "id": 7,
+    "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+    "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一。",
+    "image_url": "",
+    "date": "2026-12-18",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517984.html"
+  },
+  {
+    "id": 8,
+    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+    "summary": "MiniMax发布了金融AI评测基准，由40位专家联手共创，旨在打造金融领域的“终极考卷”。该评测被定位为检验金融AI能力的权威标准。",
+    "image_url": "",
+    "date": "2026-12-18",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517972.html"
+  },
+  {
+    "id": 9,
+    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+    "summary": "前Meta华人研究员创立仿真RSI创业公司，其研发的机器人演奏《献给爱丽丝》视频获上万点赞。",
+    "image_url": "",
+    "date": "2026-12-18",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517873.html"
+  },
+  {
+    "id": 10,
+    "title": "对话陈安妮：搞破产了都要做仿生Agent",
+    "summary": "陈安妮表示即使破产也要做仿生Agent，其项目Livo的目标是打造仿生大脑。",
+    "image_url": "",
+    "date": "2026-12-18",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/517876.html"
+  },
+  {
+    "id": 11,
+    "title": "阿里千问，置身腾讯内了？",
+    "summary": "腾讯WorkBuddy宣布接入阿里最新一代旗舰大模型Qwen4-Max，该模型拥有2.4万亿参数，支持原生视觉能力和百万Token上下文窗口，付费用户可优先使用。分析认为，腾讯早期混元大模型表现不佳反而成就了WorkBuddy，后者自3月9日上线以来已陆续接入DeepSeek、Kimi、GLM、MiniMax等多家国产大模型。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/93590.html"
+  },
+  {
+    "id": 12,
+    "title": "线下活动｜TRAE Friends 47 城社区活动开启报名",
+    "summary": "TRAE Friends 47城社区活动现已开启报名，报名链接为 https://bytedance.larkoffice.com/wiki/VoMcwICLsi9oWgkjygYcu6ROn6L 。本文作者为@TRAE.ai，原文链接：https://mp.weixin.qq.com/s/eyUd2QieaiB1NN4wVlvwLw 。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/93586.html"
+  },
+  {
+    "id": 13,
+    "title": "WorkBuddy新版发布，新增的9个贴心功能，好用到爆",
+    "summary": "WorkBuddy近期推送了5.13.1和5.13.2版本更新，新增9个贴心功能。其中账号切换功能已上线，支持同手机号下个人版与教育公益版（企业版）之间切换，方便用户领取两边积分；不同手机号的账号切换正在开发测试中。",
+    "image_url": "",
+    "date": "2026-12-18",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/93400.html"
+  },
+  {
+    "id": 14,
+    "title": "一文带你上手 Agent Team",
+    "summary": "当前AI工具虽能高效完成写方案、写代码、跑测试、查数据等单点任务，但因缺乏衔接能力，反而让人沦为AI之间的“传话筒”和“项目经理”，协作效率并未真正提升。TRAE Agent Team针对这一问题推出解决方案，通过“团队助理”帮助用户拆解项目目标，打通AI工具之间的协作衔接。",
+    "image_url": "",
+    "date": "2026-12-18",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/93371.html"
+  },
+  {
+    "id": 15,
+    "title": "The year AI got better, and the backlash got worse",
+    "summary": "2024年AI从聊天机器人进化到智能体，模型能力大幅提升，但公众的抵触情绪也随之加剧。The Verge资深AI记者Hayden Field参与年度AI回顾，探讨了AI发展及媒体报道相关问题。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+  },
+  {
+    "id": 16,
+    "title": "查看网站地图\n            >",
+    "summary": "该新闻内容仅为网站地图导航页面，未包含任何实质性新闻信息、数据或人名，无法提炼摘要。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://www.10jqka.com.cn/sitemap_index.shtml"
+  },
+  {
+    "id": 17,
+    "title": "快来@国务院！中国政府网联合南方财经开展“我为政府工作报告提建议”活动",
+    "summary": "中国政府网联合南方财经开展“我为政府工作报告提建议”活动，邀请公众为政府工作报告建言献策。活动通过@国务院的方式征集意见建议。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066928.shtml"
+  },
+  {
+    "id": 18,
+    "title": "对政府工作，你怎么看？希望怎么干？期待一份怎样的2027年《政府工作报告》？即日起，中国政府网(www.gov.cn)联合南方财经全媒体集团旗下21财经客户端、南方财经网、21经济网开展“@国务院 ...",
+    "summary": "中国政府网联合南方财经全媒体集团旗下21财经客户端、南方财经网、21经济网开展“@国务院 我为政府工作报告提建议”网民建言征集活动，邀请公众对政府工作发表看法、提出期望。活动旨在为2027年《政府工作报告》起草工作收集意见建议。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066928.shtml"
+  },
+  {
+    "id": 19,
+    "title": "重要数据将公布，来看下周财经大事",
+    "summary": "下周将公布多项重要经济数据，包括中国8月CPI、PPI以及美国8月CPI等关键通胀指标。此外，欧洲央行将公布利率决议，市场关注其货币政策走向。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066908.shtml"
+  },
+  {
+    "id": 20,
+    "title": "下周，新一期LPR将公布、2只新股开放申购、美股将于圣诞节休市……一起来看下周财经大事——1.多项重要数据将公布12月21日(周一)，中国人民银行将公布新一期LPR。12月24日(周四)，国家统计 ...",
+    "summary": "下周中国人民银行将公布新一期LPR，国家统计局将发布多项重要经济数据。同期有2只新股开放申购，美股因圣诞节休市。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066908.shtml"
+  },
+  {
+    "id": 21,
+    "title": "中通：相关业务责任人停职，接受调查",
+    "summary": "中通快递宣布对相关业务责任人予以停职，并接受调查。此举系针对近期相关业务问题的处理措施，具体调查原因及涉事人员姓名尚未披露。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066907.shtml"
+  },
+  {
+    "id": 22,
+    "title": "生活中，你会在网上找“海外代购”买东西吗？现如今，无论是化妆品、衣服鞋帽，还是进口奶粉、进口药等，不少消费者会选择“海外直邮”的方式进行网购。但这些“海淘”来的东西真的靠谱吗？ ...",
+    "summary": "消费者越来越多选择“海外直邮”网购化妆品、衣服鞋帽、进口奶粉和药品等商品，但這些“海淘”商品是否靠谱引发关注。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066907.shtml"
+  },
+  {
+    "id": 23,
+    "title": "390天、11轮投票无果，联合国时隔65年或再设“代理秘书长”",
+    "summary": "联合国秘书长遴选已持续390天、历经11轮投票仍无结果，时隔65年可能再次设立“代理秘书长”一职以填补空缺。这一僵局凸显成员国在人选问题上的深刻分歧，代理秘书长方案能否获得各方接受尚待观察。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066890.shtml"
+  },
+  {
+    "id": 24,
+    "title": "时隔65年，联合国或再次迎来代理秘书长。据央视新闻19日报道，联合国安理会成员未能就新任联合国秘书长人选达成一致，已决定另外物色一名代理秘书长，暂时主持联合国工作。知情人士称，来自 ...",
+    "summary": "联合国安理会成员未能就新任联合国秘书长人选达成一致，决定另物色一名代理秘书长暂时主持联合国工作。这是时隔65年联合国或再次迎来代理秘书长。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066890.shtml"
+  },
+  {
+    "id": 25,
+    "title": "这只长牛股，本周资金买入居首",
+    "summary": "本周资金买入居首的长牛股获市场重点关注，资金持续流入态势明显。该股凭借稳健的基本面表现，成为本周资金净买入最多的标的。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066828.shtml"
+  },
+  {
+    "id": 26,
+    "title": "本周(12月14日至18日)，港股市场主要股指涨跌不一，恒生指数累计跌0.99%，恒生科技指数涨0.21%，恒生中国企业指数跌0.25%。据证券时报.数据宝统计，本周南向资金合计净买入114.4亿港元。建 ...",
+    "summary": "本周港股主要股指涨跌不一，恒生指数累计跌0.99%，恒生科技指数涨0.21%，恒生中国企业指数跌0.25%。据证券时报·数据宝统计，本周南向资金合计净买入114.4亿港元。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066828.shtml"
+  },
+  {
+    "id": 27,
+    "title": "官方明确：明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+    "summary": "官方明确，明年国家将适当提高城乡居民基础养老金和退休人员基本养老金。此举旨在保障和改善民生，稳步提高社会保障水平。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066815.shtml"
+  },
+  {
+    "id": 28,
+    "title": "第18届中国经济年会(2026—2027)今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待 ...",
+    "summary": "第18届中国经济年会（2026—2027）今天在北京举办，中央财办分管日常工作的副主任、中央农办主任韩文秀在会上表示，2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇偏低群体倾斜。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066815.shtml"
+  },
+  {
+    "id": 29,
+    "title": "聚合力 稳预期 谋共赢——从迈阿密之行看中国元首外交的格局与担当",
+    "summary": "中国国家主席习近平出席在迈阿密举行的中美元首会晤，就中美关系及共同关心的国际和地区问题深入交换意见。此访展现了中方推动构建稳定、健康、可持续中美关系的诚意与担当，为两国关系发展指明了方向。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066772.shtml"
+  },
+  {
+    "id": 30,
+    "title": "新华社北京12月20日电题：聚合力稳预期谋共赢——从迈阿密之行看中国元首外交的格局与担当新华社记者朱婉君12月13日至16日，国家主席习近平赴美国迈阿密出席二十国集团(G20)领导人第二十一 ...",
+    "summary": "国家主席习近平于12月13日至16日赴美国迈阿密出席二十国集团（G20）领导人第二十一次峰会。此次迈阿密之行展现了新形势下中国元首外交聚合力、稳预期、谋共赢的格局与担当。",
+    "image_url": "",
+    "date": "2026-12-19",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261220/c683066772.shtml"
+  }
+]
