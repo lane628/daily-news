@@ -3,20 +3,20 @@
     {
       "name": "上证指数",
       "symbol": "s_sh000001",
-      "price": 3619.74,
-      "change": 0.1
+      "price": 3624.26,
+      "change": 0.12
     },
     {
       "name": "深证成指",
       "symbol": "s_sz399001",
-      "price": 10722.55,
-      "change": -0.84
+      "price": 10833.03,
+      "change": 1.03
     },
     {
       "name": "创业板指",
       "symbol": "s_sz399006",
-      "price": 2338.39,
-      "change": -1.19
+      "price": 2365.32,
+      "change": 1.15
     },
     {
       "name": "道琼斯",
@@ -39,9 +39,9 @@
     {
       "name": "恒生指数",
       "symbol": "^HSI",
-      "price": 22006.64,
-      "change": 0.23
+      "price": 22206.94,
+      "change": 1.53
     }
   ],
-  "updated": "2026-12-20 06:00"
+  "updated": "2026-12-21 07:10"
 }
