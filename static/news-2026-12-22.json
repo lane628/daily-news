@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+    "summary": "马斯克旗下SpaceX的星舰两级火箭首次实现完整回收，且均可直接复飞，再创历史。该目标旨在将入轨成本降低99%。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/518892.html"
+  },
+  {
+    "id": 2,
+    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+    "summary": "伯克利数学系教授用Astra突袭博士生课题引发关注，丘成桐曾组织800人使用AI。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/518871.html"
+  },
+  {
+    "id": 3,
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "summary": "厘清智能发布Litchi World，旨在推动机器人训练环境随任务扩展。该平台通过标准化接口支持训练场景的动态生成与扩展，提升机器人策略在不同任务间的迁移能力。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/518852.html"
+  },
+  {
+    "id": 4,
+    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+    "summary": "自变量公司推出WALL-B具身通用模型，该模型可支撑复杂任务，并已基于同一套模型造出三种不同类型的机器人，标志着“模型决定硬件”的时代开启。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/518834.html"
+  },
+  {
+    "id": 5,
+    "title": "腾势Z9S预售，迪迪虾也要上车了",
+    "summary": "腾势Z9S正式开启预售，纯电续航达1100km。迪迪虾也将上车该车型。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/518830.html"
+  },
+  {
+    "id": 6,
+    "title": "QQ音乐App上架“互动影游”，寻找听歌之外的新付费故事",
+    "summary": "QQ音乐App近日上线互动影像作品《嘘！我的男友是顶流》，由北京千和世纪文化传播有限公司开发制作发行，QQ音乐提供平台分发、付费与技术支持。该作品在QQ音乐首页设有一键开玩入口，表明QQ音乐正将互动影像内容纳入平台主推荐体系，拓宽内容边界。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/94621.html"
+  },
+  {
+    "id": 7,
+    "title": "从用户意图与使用体验出发，洞察 Agent 线上表现",
+    "summary": "Agent上线后，除请求量、响应耗时、Token消耗、工具调用成功率等常规指标外，还需深入理解用户使用Agent的具体场景及实际表现。由于Agent通过统一对话入口承载多种业务需求，不同任务对响应速度、资源消耗和交付质量要求各异，用户遇到的问题未必表现为异常或调用失败，可能是一次耗时较长的执行或几轮反复纠正。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/94610.html"
+  },
+  {
+    "id": 8,
+    "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+    "summary": "本文系统阐述了从辅助编码到Agent主导交付的AI原生研发系统实战框架，涵盖企业级软件复杂度挑战、范式重构与总体架构、研发平台三阶段演进、多智能体矩阵及知识工程等六大板块。文章重点介绍了“在线+离线”数据闭环、人机协同管控面与云端沙盒运行时底座，并通过Agent能力消融实验和双十一实战数据验证了组织级效能度量升级与模式演进规律。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/94555.html"
+  },
+  {
+    "id": 9,
+    "title": "小红书推荐系统潮汐计算Agent：让闲置算力持续创造业务价值",
+    "summary": "小红书技术REDtech推出《Agent驱动的推荐系统工程实践》专栏，聚焦推荐系统对Agentic研发新范式的探索。专栏覆盖需求理解、代码开发、变更风险分析、效果与质量评测、发布执行、线上观测和问题诊断等真实场景，围绕上下文组织、工具体系、长程任务Harness、安全边界与反馈机制展开生产实践。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/94535.html"
+  },
+  {
+    "id": 10,
+    "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent",
+    "summary": "WeClaw复盘了一年从Prompt到Agent Runtime的工程演进：过去需要工程师盯盘数周才能将大模型推理吞吐提升100%，如今用户手机发一句话，Agent即可在云端自主完成调研、部署与压测。文章探讨了在C++大本营逆势选用Python、放弃海量Tool Schema注入转向MCP统一执行工具、长任务崩溃后状态无损恢复等关键决策，并指出Agent在业务中翻车往往问题不在模型。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/94492.html"
+  },
+  {
+    "id": 11,
+    "title": "全国首个「Token自由岛」正式开服啦！",
+    "summary": "12月22日，浙江嵊泗县联合阿里公益、千问办公宣布将黄龙岛打造成全国首个「Token自由岛」，同步推出「数字游民支持计划」和「理想岛AI改造计划」。游客登岛后会收到“您已进入Token覆盖区域”的短信提示，而“token（词元）”恰好是新华社评出的年度词。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/94346.html"
+  },
+  {
+    "id": 12,
+    "title": "百炼上线Harness Sandbox：一个模板拉起云端沙箱",
+    "summary": "阿里云百炼上线Harness Sandbox，提供云端安全沙箱与多种Harness托管模板，支持代码执行、浏览器操作和文件处理，并兼容E2B SDK/API协议。该服务支持通过控制台、DashScope SDK（Python/Java）、E2B官方SDK及REST API接入，可满足研发Agent跑代码、核对测试结果以及数据分析Agent读表格、算指标、存报告等需求。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/94332.html"
+  },
+  {
+    "id": 13,
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "summary": "Grammarly母公司Superhuman同意支付300万至350万美元，就“专家评审”AI功能未经许可使用记者Julia Angwin等专家姓名的集体诉讼达成和解。Angwin今年早些时候提起诉讼，指控Superhuman侵犯了专家的隐私权和公开权。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  },
+  {
+    "id": 14,
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "summary": "OpenAI和Anthropic声称解决了世界上一些最大的数学难题，但似乎不愿遵循该领域“展示你的工作”的基本规则，甚至未妥善公布其发现。数学家们对此提出质疑，要求两家公司拿出证据。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+  },
+  {
+    "id": 15,
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "summary": "谷歌承认其AI搜索功能正在减少来源网站的访问流量。在12月15日发布的一份已被删除的谷歌云博客文章中，谷歌代表维诺德·穆拉利达尔和迈克·汉森表示，“远更少的人”点击进入信息来源网站。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "ai",
+    "source": "The Verge - AI",
+    "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+  },
+  {
+    "id": 16,
+    "title": "查看网站地图\n            >",
+    "summary": "该新闻标题为“查看网站地图”，内容为空，未提供任何实质性信息或数据，无法提炼核心内容。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://www.10jqka.com.cn/sitemap_index.shtml"
+  },
+  {
+    "id": 17,
+    "title": "厄尔尼诺下饲料成本先涨 养殖户为何先承压",
+    "summary": "受厄尔尼诺影响，饲料原料价格率先上涨，玉米、豆粕等主要原料涨幅明显。养殖户因饲料成本占养殖总成本比重高，且终端产品价格传导滞后，成为最先承压的环节。业内人士指出，若原料价格持续高位运行，中小养殖户资金压力将进一步加大。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183948.shtml"
+  },
+  {
+    "id": 18,
+    "title": "芝加哥糙米期货较年初低点涨了一倍多，泰国白米出口报价一年涨超30%。市场忙着找种植业的涨价主线，却漏掉了链条另一端：饲料占养殖成本六到七成，粮价预期先推高的是养殖户的投入，不是他 ...",
+    "summary": "芝加哥糙米期货较年初低点涨了一倍多，泰国白米出口报价一年涨超30%。市场关注种植业涨价主线，却忽略了饲料占养殖成本六到七成，粮价预期先推高的是养殖户的投入成本。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183948.shtml"
+  },
+  {
+    "id": 19,
+    "title": "利欧股份 制造毛利挑大梁 流量规模与估值修复并行",
+    "summary": "利欧股份制造业务毛利成为主要利润来源，流量业务规模持续扩张，估值修复与规模增长并行推进。公司通过制造板块挑大梁、流量业务做规模的双轮驱动格局，实现盈利能力与估值水平的同步改善。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183701.shtml"
+  },
+  {
+    "id": 20,
+    "title": "八成收入只赚4%毛利的媒体代理，一成六的机械制造却贡献了过半毛利。12月21日涨停、主力净流入9.95亿元，市场把利欧股份当成AI营销弹性标的，账本却给出另一套答案：真正决定它值295亿元还 ...",
+    "summary": "利欧股份八成收入来自毛利率仅4%的媒体代理业务，一成六收入的机械制造业务却贡献过半毛利；12月21日该股涨停、主力净流入9.95亿元，市场将其视为AI营销弹性标的，但其账本结构与295亿元估值存在明显背离。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183701.shtml"
+  },
+  {
+    "id": 21,
+    "title": "金科股份 重整轻装启新程 不动产运营转型观察",
+    "summary": "金科股份完成重整后轻装上阵，加速向不动产运营转型。公司通过重整化解债务风险，聚焦存量资产盘活与运营能力提升，探索新发展模式。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183639.shtml"
+  },
+  {
+    "id": 22,
+    "title": "一边是2025年归母净利293.25亿元、负债率从109.8%降到64.29%，一边是0.41元股价、3.49亿元前三季营收和连续20个交易日低于1元。金科股份这场破产重整把资产负债表救回来了，却没能把利润表 ...",
+    "summary": "金科股份破产重整后资产负债表显著改善，2025年归母净利达293.25亿元，负债率从109.8%降至64.29%。但公司股价仅0.41元，前三季营收3.49亿元，且连续20个交易日低于1元，利润表未能同步修复。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183639.shtml"
+  },
+  {
+    "id": 23,
+    "title": "五洲新春 机器人丝杠稳步推进 轴承主业筑底修复",
+    "summary": "五洲新春机器人丝杠业务稳步推进，轴承主业筑底修复。公司双主业协同发展，机器人丝杠有望贡献新增量。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183568.shtml"
+  },
+  {
+    "id": 24,
+    "title": "前三季度归母净利润 9.83 亿元，同比大增 898%，扣掉这笔钱后只剩 0.70 亿元，同比还是负增长。账面最亮的那行数字离主业有多远，决定了 230 亿市值里有多少是在为一个尚未量产的零件买单。 ...",
+    "summary": "前三季度归母净利润9.83亿元，同比大增898%，但扣除一笔非经常性收益后仅剩0.70亿元，同比转为负增长。账面最亮眼的利润数字与主业实际盈利能力差距悬殊，230亿市值中有多少是在为一个尚未量产的零件买单，值得警惕。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183568.shtml"
+  },
+  {
+    "id": 25,
+    "title": "四川长虹 算力协同进阶 华丰价值重估与主业盈利修复",
+    "summary": "四川长虹通过算力协同进阶推动华丰价值重估，同时主业盈利呈现修复态势。公司在算力资源整合与业务协同方面取得进展，华丰资产价值获得市场重新评估，主业盈利能力逐步改善。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183365.shtml"
+  },
+  {
+    "id": 26,
+    "title": "单季归母从15.48亿元砸到负15.87亿元，扣非却始终趴在0.2亿元上下，四川长虹的利润表被一笔股权公允价值拉成了过山车。12月23日盘中截至14:01，算力概念再度异动，它冲高后停在6.19元原地踏 ...",
+    "summary": "四川长虹单季归母净利润从15.48亿元骤降至-15.87亿元，但扣非净利润始终维持在0.2亿元左右，利润表因一笔股权公允价值变动而剧烈波动。12月23日盘中截至14:01，算力概念再度异动，四川长虹冲高后停在6.19元。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183365.shtml"
+  },
+  {
+    "id": 27,
+    "title": "叉车出海毛利率31.2%的剪刀差还能撑多久",
+    "summary": "叉车出海业务毛利率达31.2%，与国内市场形成显著剪刀差，但这一高毛利优势能否持续存疑。核心问题在于海外市场竞争加剧与成本压力上升，可能逐步压缩利润空间。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183363.shtml"
+  },
+  {
+    "id": 28,
+    "title": "2026年前三季度，杭叉外销收入65.3亿元、毛利率31.2%，同比还提升了2.9个百分点；同期国内叉车行业III类电动步行式仓储车占了56.83%的销量，单价被压到近乎白菜。一家公司把四成以上收入押 ...",
+    "summary": "2026年前三季度，杭叉外销收入达65.3亿元，毛利率31.2%，同比提升2.9个百分点。同期国内叉车行业III类电动步行式仓储车占销量56.83%，单价被压至近乎白菜价，而杭叉将四成以上收入押注海外市场。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183363.shtml"
+  },
+  {
+    "id": 29,
+    "title": "45亿可转债砸向24万平米高多层板 景旺电子押的是认证不是产能",
+    "summary": "景旺电子拟发行45亿元可转债，投向24万平方米高多层板项目，重点在于获取客户认证而非单纯扩大产能。公司押注高多层板认证壁垒，以认证优势抢占市场先机。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183361.shtml"
+  },
+  {
+    "id": 30,
+    "title": "同一天，两家PCB厂交出了两份截然相反的答卷。超声电子承认高速PCB没进头部AI服务器供应商名录，景旺电子则抛出45.19亿元可转债，把33.89亿元砸向年产24万平方米、层数均高于20层的高密度线 ...",
+    "summary": "同一天，两家PCB厂交出相反答卷：超声电子承认高速PCB未进入头部AI服务器供应商名录，景旺电子则抛出45.19亿元可转债，其中33.89亿元投向年产24万平方米、层数均高于20层的高密度线路板项目。",
+    "image_url": "",
+    "date": "2026-12-22",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261223/c683183361.shtml"
+  }
+]
