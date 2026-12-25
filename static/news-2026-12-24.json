@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
+    "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出E8T系列，号称“十年最强影游旗舰”。该系列首次实现芯、光、屏同步升级。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/519330.html"
+  },
+  {
+    "id": 2,
+    "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+    "summary": "国产AI在新药结构预测领域取得全球领先突破，首选成功率达82%，打破行业天花板。该成果被称为中国版“AI联合科学家”，标志着我国在AI辅助药物研发领域迈入世界前列。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/519324.html"
+  },
+  {
+    "id": 3,
+    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+    "summary": "北大系团队推出科研Personal Agent Fili，可自动完成从论文追踪到实验台操作的科研流程。团队同时开源RSI4S-Bench基准，实测科研Agent的递归自我改进能力。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/519301.html"
+  },
+  {
+    "id": 4,
+    "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+    "summary": "特斯拉CEO马斯克宣布，Cybercab以20万元售价开启个人车主交付，改写Robotaxi游戏规则。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/519293.html"
+  },
+  {
+    "id": 5,
+    "title": "Claude Code之父自曝已告别命令行",
+    "summary": "Claude Code之父自曝已告别命令行，95%的任务在云端运行。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "量子位",
+    "source_url": "https://www.qbitai.com/2026/12/519147.html"
+  },
+  {
+    "id": 6,
+    "title": "Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿",
+    "summary": "快手Tianmu团队研究发现，电商视频生成质量高度依赖Agent任务规划与底层模型能力的匹配程度。在100个电商视频生成任务实验中，单独引入Agent编排或领域后训练分别将视频可用率从18%提升至38%和32%，二者协同后达到90%。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95448.html"
+  },
+  {
+    "id": 7,
+    "title": "当 Agent 成为研发主体，淘宝如何重构企业级研发体系？",
+    "summary": "InfoQ专访淘天业务技术团队四位成员，探讨当Agent承担实际工作后，淘宝如何重构围绕人的专业分工建立的研发体系。报道从淘宝AI原生研发系统、淘天SRE Agent和TaoDesign三项实践切入，观察Agent进入需求交付、生产运维和设计协作后各团队让Agent承担真实业务任务的具体解法。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95424.html"
+  },
+  {
+    "id": 8,
+    "title": "从创造力评测到生活世界引擎：Dots 发布 LifeArena 与 LifeWorld",
+    "summary": "小红书Dots团队近日发布两项AI for Life方向成果：LifeArena是基于人类偏好的生活场景评测平台，12个主流模型在六大赛道336道真实任务上同台作答，由人类评委匿名盲评产生初始榜单，并即日起开放模型对战、基于用户投票持续更新社区榜单；LifeWorld则是面向Personal Agent的模拟生活世界引擎。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95412.html"
+  },
+  {
+    "id": 9,
+    "title": "实战分享：从0到1手搓一个 Agent Harness",
+    "summary": "作者因对agent loop、tool call、MCP、subagent、上下文压缩等概念理解浮于表面，参考dsh从0手写了一个最小Agent Harness实现。该实现从一次LLM HTTP请求起步，逐步扩展为能调工具、能持久化、能对外提供服务、能接MCP、能派子agent的完整agent，每节只讲核心原理和核心代码。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95400.html"
+  },
+  {
+    "id": 10,
+    "title": "AI大厂，集体盯上了用户的“嘴”？",
+    "summary": "国内外AI大厂正加速布局语音交互，挑战已使用几十年的键盘鼠标操作方式。12月14日ChatGPT推出Skydive，可实时查看电脑屏幕、听取语音指令并代为操作鼠标键盘，用户无需离开当前软件。CNBC报道称，AI语音交互正在对传统办公交互方式构成冲击。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95377.html"
+  },
+  {
+    "id": 11,
+    "title": "微博CEO王高飞发文，Claude这家公司真是太坏了",
+    "summary": "微博CEO王高飞12月22日发文吐槽Claude公司，称其用Claude和DeepSeek处理同一批账单时数据相差15%，拿DeepSeek结果让Claude复核后Claude承认算错。王高飞还提到前两个月听说Claude针对中文输入做降智处理，而Anthropic于12月18日承认今年6月曾上线一项安全机制。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95439.html"
+  },
+  {
+    "id": 12,
+    "title": "来堆友参与「天猫健康滋补礼赠视觉设计大赛」，丰厚奖金、爆款礼盒带回家！",
+    "summary": "天猫健康在堆友平台正式启动「滋补礼赠视觉设计大赛」，以「让心意有新义」为主题，邀请创作者为滋补礼赠设计焕新表达。大赛设有丰厚现金奖励及爆款礼盒等奖项，参赛者可前往电脑端大赛专题页面（https://d.design/competition/jkgift）查看详情并参与。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95259.html"
+  },
+  {
+    "id": 13,
+    "title": "月活300万的腾讯龙虾，说没就没了",
+    "summary": "腾讯旗下AI产品QClaw于今日凌晨正式停止运营，从今年3月内测至今仅存活9个多月，其9月月活曾达317.3万。与此同时，字节豆包工作日活已突破1200万，腾讯WorkBuddy日活突破1000万，阿里千问办公上线首月用户突破3000万，百度搭子11月PC端月活达1229.7万。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95247.html"
+  },
+  {
+    "id": 14,
+    "title": "腾讯混元发布并开源新一代模型Hy4.1 flash",
+    "summary": "腾讯混元发布并开源新一代flash模型Hy4.1 flash，API同步上线腾讯云TokenHub。新模型在日常办公、前端编程和电脑操作上进步显著，尤其适用于高频生产力任务，且API价格保持不变：每百万Tokens输入0.5元、输出2元、命中缓存0.02元。混元团队扩大后训练规模并将WorkBuddy Harness引入强化学习训练，显著提升了PPT编辑、Word文档处理和表格处理等任务表现，“许愿式”前端编程能力也明显提升。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95243.html"
+  },
+  {
+    "id": 15,
+    "title": "WorkBuddy接入Hy4.1 Flash，免费到2027年1月底",
+    "summary": "腾讯混元于12月24日正式发布并开源Hy4.1 Flash模型，该模型主攻PPT制作、Word编辑、Excel处理及网页生成等高频办公场景，任务通过率达95.24%。腾讯WorkBuddy同步接入该模型并限时免费至2027年1月31日，同时上线自动电脑操作能力，支持网页操作、表单填写和文件整理等日常任务。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "ai",
+    "source": "AI星球",
+    "source_url": "https://www.aixq.cc/95454.html"
+  },
+  {
+    "id": 16,
+    "title": "查看网站地图\n            >",
+    "summary": "该新闻页面仅显示“查看网站地图”的导航标题，未包含任何实质性新闻内容、数据或人名信息，无法提炼有效摘要。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://www.10jqka.com.cn/sitemap_index.shtml"
+  },
+  {
+    "id": 17,
+    "title": "乌境内“星链”曾被限速 马斯克：相关条款遭蓄意违反",
+    "summary": "马斯克表示，乌克兰境内“星链”服务曾被限速，原因是相关条款遭到蓄意违反。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276384.shtml"
+  },
+  {
+    "id": 18,
+    "title": "据央视新闻报道，美国太空探索技术公司(SpaceX(SPCX.US))首席执行官马斯克12月24日在社交媒体发文称，民用系统并非用于进攻性军事行动，这一直是“星链”的服务条款。他称，相关条款遭到蓄 ...",
+    "summary": "马斯克12月24日在社交媒体发文称，民用系统并非用于进攻性军事行动，这一直是“星链”的服务条款。他表示相关条款遭到蓄意违反。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276384.shtml"
+  },
+  {
+    "id": 19,
+    "title": "外交部：敦促美方不得推动芯片出口管制法案落地生效",
+    "summary": "外交部发言人敦促美方不得推动芯片出口管制法案落地生效，指出该法案泛化国家安全概念、滥用出口管制，损害全球产业链供应链稳定。中方敦促美方停止错误做法，维护中美经贸关系健康稳定发展。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276378.shtml"
+  },
+  {
+    "id": 20,
+    "title": "12月25日，外交部发言人郭嘉昆主持例行记者会。问：美国总统特朗普表示自己将签署芯片出口管制法案。中方已敦促美方不要将该法案变成法律，如果特朗普确实签署此项法案，会对中美本周早先时 ...",
+    "summary": "12月25日，外交部发言人郭嘉昆主持例行记者会，就美国总统特朗普表示将签署芯片出口管制法案一事回应。中方已敦促美方不要将该法案变成法律，并警告若特朗普确实签署，将对中美关系产生影响。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276378.shtml"
+  },
+  {
+    "id": 21,
+    "title": "绿营政客拿大陆手机尖叫“好脏”，丑态毕露当场被怼",
+    "summary": "绿营政客在公开场合看到大陆手机后尖叫“好脏”，当场遭到反驳，丑态毕露。该事件引发舆论关注，批评其刻意制造对立。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276354.shtml"
+  },
+  {
+    "id": 22,
+    "title": "据凤凰卫视报道，民进党籍前民意代表高嘉瑜日前在台媒节目中嫌弃大陆手机“好脏”，还做出夸张丑态。不料当场被揭露，她自己用的手机也是“made in China”。 ...",
+    "summary": "民进党籍前民意代表高嘉瑜在台媒节目中嫌弃大陆手机“好脏”并做出夸张丑态，当场被揭露她自己用的手机也是“made in China”。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276354.shtml"
+  },
+  {
+    "id": 23,
+    "title": "PriceSeek提醒：黑龙江龙新PMMA装置停车 重启时间未定",
+    "summary": "黑龙江龙新PMMA装置已停车，重启时间尚未确定。PriceSeek发布提醒，关注该装置停车对PMMA市场供应的影响。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276331.shtml"
+  },
+  {
+    "id": 24,
+    "title": "生意社12月25日讯12月25日，黑龙江龙新产能为2万吨/年的PMMA装置停车，具体开启时间未定。 PriceSeek评析 PMMA，多空评分：1现货方面，黑龙江龙新2万吨/年PMMA装置自12月起持续停车，12月25 ...",
+    "summary": "黑龙江龙新产能为2万吨/年的PMMA装置于12月25日停车，具体开启时间未定。该装置自12月起持续停车，PriceSeek评析PMMA多空评分为1。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276331.shtml"
+  },
+  {
+    "id": 25,
+    "title": "财政部，布置明年十大任务！",
+    "summary": "财政部召开会议部署明年十大重点任务，涵盖扩大有效投资、支持科技创新、保障民生等领域。会议强调要实施更加积极的财政政策，加大财政支出强度，优化支出结构，兜牢基层“三保”底线。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276306.shtml"
+  },
+  {
+    "id": 26,
+    "title": "12月24日至25日，全国财政工作会议在北京召开，财政部党组书记、部长蓝佛安作工作报告。会议总结2026年财政工作，布置2027年重点任务，要求2027年财政政策更加积极有效，既要持续用力，用好 ...",
+    "summary": "全国财政工作会议12月24日至25日在北京召开，财政部党组书记、部长蓝佛安作工作报告。会议总结2026年财政工作，布置2027年重点任务，要求2027年财政政策更加积极有效，既要持续用力，用好政策空间。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276306.shtml"
+  },
+  {
+    "id": 27,
+    "title": "外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制",
+    "summary": "外交部表示，中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276257.shtml"
+  },
+  {
+    "id": 28,
+    "title": "据澎湃新闻，外交部发言人郭嘉昆主持例行记者会。有记者提问，美国总统特朗普表示自己将签署芯片出口管制法案。中方已敦促美方不要将该法案变成法律，如果特朗普确实签署此项法案，会对中美 ...",
+    "summary": "外交部发言人郭嘉昆主持例行记者会，就美国总统特朗普表示将签署芯片出口管制法案一事回应记者提问。中方已敦促美方不要将该法案变成法律。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276257.shtml"
+  },
+  {
+    "id": 29,
+    "title": "嘉美包装 追觅系入主后的概念与主业落差 新班子先要把罐装单季利润做回旺季",
+    "summary": "嘉美包装在追觅系入主后，新管理层面临概念炒作与主业盈利的落差，当前首要任务是将罐装业务单季利润恢复至旺季水平。公司需在追觅系入主带来的市场预期与包装主业实际经营之间找到平衡，推动核心业务盈利能力回升。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276189.shtml"
+  },
+  {
+    "id": 30,
+    "title": "六天三板，12月25日收盘涨6.29%至11.15元，换手17.35%。前一晚公司刚公告：实控人俞浩关联企业独立运作，与上市公司无业务关联，不涉及机器人、扫地机器人。市场买的是追觅系这个选项，上市 ...",
+    "summary": "某公司股价六天内三次涨停，12月25日收盘涨6.29%至11.15元，换手率达17.35%。此前一晚公司公告称，实控人俞浩关联企业独立运作，与上市公司无业务关联，不涉及机器人、扫地机器人业务。市场炒作逻辑在于追觅系资产注入预期。",
+    "image_url": "",
+    "date": "2026-12-24",
+    "category": "finance",
+    "source": "同花顺",
+    "source_url": "http://news.10jqka.com.cn/20261225/c683276189.shtml"
+  }
+]

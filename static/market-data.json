@@ -3,38 +3,38 @@
     {
       "name": "上证指数",
       "symbol": "s_sh000001",
-      "price": 3583.72,
-      "change": 0.14
+      "price": 3557.74,
+      "change": -0.73
     },
     {
       "name": "深证成指",
       "symbol": "s_sz399001",
-      "price": 10478.06,
-      "change": 0.39
+      "price": 10310.05,
+      "change": -1.6
     },
     {
       "name": "创业板指",
       "symbol": "s_sz399006",
-      "price": 2238.04,
-      "change": 0.48
+      "price": 2189.33,
+      "change": -2.18
     },
     {
       "name": "道琼斯",
       "symbol": "^DJI",
-      "price": 50106.46,
-      "change": 0.62
+      "price": 50539.15,
+      "change": 1.52
     },
     {
       "name": "纳斯达克",
       "symbol": "^IXIC",
-      "price": 25028.96,
-      "change": 0.05
+      "price": 25187.15,
+      "change": 1.78
     },
     {
       "name": "标普500",
       "symbol": "^GSPC",
-      "price": 7378.44,
-      "change": 0.4
+      "price": 7430.93,
+      "change": 1.54
     },
     {
       "name": "恒生指数",
@@ -43,5 +43,5 @@
       "change": 2.1
     }
   ],
-  "updated": "2026-12-24 07:12"
+  "updated": "2026-12-25 07:31"
 }
